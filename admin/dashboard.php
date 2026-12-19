@@ -1,0 +1,1 @@
+<?php $pageTitle='Dashboard Admin'; require_once '../includes/dashboard.php'; ?>
